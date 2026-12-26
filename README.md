@@ -21,13 +21,13 @@ Lingbloom 是一款**本地优先、单文件即可离线运行**的英语词汇
 
 > 所有水彩夜景背景、卷轴浅金背景与应用图标均为本项目原创绘制素材，UI 采用深蓝银边菜单与衬线大标题视觉语言；**不使用 Square Enix 官方图片或商标素材**。
 
-| 深夜群青 · 练习主界面 | 关联记忆 · 词族 / 词根 / 易混 |
+| 晨曦卷轴 · 练习主界面 | 晨曦卷轴 · 关联记忆 |
 | :---: | :---: |
-| ![练习主界面](docs/screenshots/01-practice-night.png) | ![关联记忆](docs/screenshots/09-assoc-memory-night.png) |
+| ![练习主界面（晨曦卷轴）](docs/screenshots/03-practice-dawn.png) | ![关联记忆（晨曦卷轴）](docs/screenshots/10-assoc-memory-dawn.png) |
 
-| 场景串词 · 离线短文生成 | Android 手机端 · 学习记录弹窗 |
+| 晨曦卷轴 · 场景串词 | 晨曦卷轴 · 学习记录（手机端） |
 | :---: | :---: |
-| ![场景串词](docs/screenshots/11-scene-modal-night.png) | ![学习记录](docs/screenshots/14-study-record-mobile.png) |
+| ![场景串词（晨曦卷轴）](docs/screenshots/15-scene-modal-dawn.png) | ![学习记录（晨曦卷轴）](docs/screenshots/16-study-record-dawn-mobile.png) |
 
 更多截图（晨祷浅金主题、词库双布局、词条详情、听音场景、手机练习与词库视图）见 [`docs/screenshots/`](./docs/screenshots)。
 
