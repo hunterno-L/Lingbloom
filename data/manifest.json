@@ -1,0 +1,16 @@
+{
+  "stats": {
+    "total": 6158,
+    "cet4": 4858,
+    "cet6": 6030,
+    "ky": 4900,
+    "withPhonetic": 6158,
+    "withCollocations": 4616,
+    "withExamples": 6137,
+    "withExamExample": 4410,
+    "withBilingualExample": 6049,
+    "avgCollocations": 3.28,
+    "avgExamples": 3.87
+  },
+  "generatedAt": "2026-12-26 11:47:54"
+}

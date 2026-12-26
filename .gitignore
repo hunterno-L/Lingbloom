@@ -1,0 +1,37 @@
+# ============================================================
+# Signing keys & passwords — NEVER commit to a public repository
+# ============================================================
+*.keystore
+*.jks
+*.pk8
+*.pem
+*.keystore.bak
+android/keystore/keystore.local.json
+!android/keystore/keystore.local.example.json
+
+# Local environment secrets
+.env
+.env.*
+*.local.json
+
+# Python / Node
+__pycache__/
+*.py[cod]
+node_modules/
+
+# Android / build artifacts
+android/build/
+android/app/build/
+build/
+*.apk.idsig
+*.ap_
+*.dex
+
+# Temp / OS files
+*.tmp
+*.bak
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

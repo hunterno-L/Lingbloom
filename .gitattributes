@@ -1,0 +1,12 @@
+# Binary assets must never be line-ending converted
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.apk binary
+*.keystore binary
+*.jks binary
+*.ttf binary
+*.woff2 binary
